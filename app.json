@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "VeloWetter",
+    "slug": "VeloWetter",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon.png",
+        "backgroundColor": "#0a0f1e"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ],
+      "package": "com.jeumma.VeloWetter"
+    },
+    "plugins": [
+      "expo-location",
+      "expo-notifications"
+    ],
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "backgroundColor": "#0a0f1e"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "53f5ba03-cf0d-48d4-a690-1f33c91d7fc8"
+      }
+    }
+  }
+}

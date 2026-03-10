@@ -1,0 +1,4 @@
+node_modules\n.cache\n*.sock\n*.socket
+.cache
+*.sock
+dbus-*
